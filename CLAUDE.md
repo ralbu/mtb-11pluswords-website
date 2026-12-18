@@ -71,6 +71,7 @@ New articles arrive as a GitHub issue created from the `.github/ISSUE_TEMPLATE/a
 - All images need descriptive `alt` text.
 - Don't add FAQ schema (`FAQPage`) to articles, even when they have question-style headings or a Q&A section. The `Article` JSON-LD is the only structured data an article needs.
 - Cross-link to related articles in `src/articles/`, and add the new article as a `.feature-card` in the `.features-grid` on `src/guides.html` (the guides index). `src/index.html` has no guides listing — only a nav link to `guides.html` — so nothing there needs updating.
+- Add the article's canonical URL to `src/sitemap.xml`.
 - Work through the issue's checklist top to bottom and leave items unchecked (don't check them off) if something couldn't be completed — flag it in the PR description instead.
 
 ## Git Workflow
